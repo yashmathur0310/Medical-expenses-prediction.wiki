@@ -1,1 +1,0 @@
-This the machine learning project with deployment.
